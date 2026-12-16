@@ -28,7 +28,9 @@ Customer Churn Project /
 
 ![Dashboard](dashboard.png)
 
-Files in this Repo
-customer_churn_report.pbix - Power BI Dashboard File
-customer_churn_analysis.sql - SQL Queries Used For Analysis
+## Files in this Repo
+
+- [customer_churn_report.pbix](./customer_churn_report.pbix) - Power BI Dashboard File
+- [customer_churn_analysis.sql](./customer_churn_analysis.sql) - SQL Queries Used For Analysis
+
 
