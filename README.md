@@ -27,3 +27,8 @@ Customer Churn Project /
 --convert them Into Annual subscription plan
 
 ![Dashboard](dashboard.png)
+
+Files in this Repo
+customer_churn_report.pbix - Power BI Dashboard File
+customer_churn_analysis.sql - SQL Queries Used For Analysis
+
