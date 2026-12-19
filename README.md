@@ -22,11 +22,10 @@ Customer Churn Project /
 2. Analyzed Churn using SQL (Churn by Engagement, Plan, Age Group)
 3. Built Interactive Power BI Dashboard to visualize Churn
 
-**Business Impact:** --Identified that low-engagement customers are churning more. Recommended to focus on retention to save revenue.
---Monthly Subscripted customers Are Churning More Than Annual Subscripted Customers. Give free Access For one Mon
---convert them Into Annual subscription plan
+**Business Impact:** Monthly Revenue Lost 30.822K - 44% Of Total Monthly Revenue 
+**Decision** Monthly Plan Churn More Than Annual Plan Churn Focus On Retaining Monthly Plan Users In First 3 Months
 
-![Dashboard](dashboard.png)
+![Dashboard](customer_churn_dashboard.png)
 
 ## Files in this Repo
 
