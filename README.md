@@ -23,7 +23,7 @@ Customer Churn Project /
 3. Built Interactive Power BI Dashboard to visualize Churn
 
 **Business Impact:** Monthly Revenue Lost 30.822K - 44% Of Total Monthly Revenue 
-**Decision** Monthly Plan Churn More Than Annual Plan Churn Focus On Retaining Monthly Plan Users In First 3 Months
+Monthly Plan Churn More Than Annual Plan Churn Focus On Retaining Monthly Plan Users In First 3 Months
 
 ![Dashboard](customer_churn_dashboard.png)
 
